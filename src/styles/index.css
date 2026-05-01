@@ -1345,6 +1345,81 @@ img {
   margin-top: 16px;
 }
 
+.approval-stack {
+  display: grid;
+  gap: 14px;
+}
+
+.approval-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 26px;
+  background: var(--color-surface);
+  padding: 16px;
+}
+
+.approval-card__avatar {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-orange);
+  color: var(--color-text);
+  font-weight: 900;
+}
+
+.approval-card h2 {
+  margin: 0 0 6px;
+  color: var(--color-text);
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+.approval-card p,
+.approval-card small,
+.approval-note p {
+  color: var(--color-muted);
+}
+
+.approval-card p {
+  margin: 0 0 8px;
+}
+
+.approval-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin-top: 14px;
+}
+
+.approval-actions .button {
+  min-height: 38px;
+  padding: 0 12px;
+  font-size: 0.8rem;
+}
+
+.approval-note {
+  margin-top: 18px;
+  padding: 20px;
+}
+
+.approval-note h2 {
+  margin: 0 0 8px;
+}
+
+.approval-note p {
+  margin: 0 0 14px;
+  line-height: 1.45;
+}
+
+.approval-note a {
+  color: var(--color-orange);
+  font-weight: 850;
+}
+
 @media (min-width: 900px) {
   .app-shell,
   .landing-shell,
