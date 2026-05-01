@@ -785,6 +785,162 @@ img {
   min-height: 126px;
 }
 
+.recipe-detail-screen {
+  padding-bottom: 0;
+}
+
+.recipe-detail-hero {
+  position: relative;
+  height: 354px;
+  overflow: hidden;
+}
+
+.recipe-detail-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.recipe-detail-hero__shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.18), transparent 48%, rgba(0, 0, 0, 0.36));
+}
+
+.detail-back-button,
+.detail-save-button {
+  position: absolute;
+  top: 68px;
+}
+
+.detail-back-button {
+  left: 25px;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.13);
+}
+
+.detail-save-button {
+  right: 29px;
+}
+
+.recipe-detail-panel {
+  position: relative;
+  margin-top: -36px;
+  min-height: 526px;
+  border-radius: 38px 38px 0 0;
+  background: var(--color-bg);
+  padding: 22px 31px 118px;
+}
+
+.detail-handle {
+  width: 74px;
+  height: 4px;
+  margin: 0 auto 28px;
+  border-radius: 999px;
+  background: var(--color-faint);
+}
+
+.recipe-detail-panel h1 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 1.78rem;
+  line-height: 1.1;
+}
+
+.recipe-detail-description {
+  margin: 16px 0 20px;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.recipe-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.recipe-meta-row span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  padding: 9px 11px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.recipe-meta-row svg {
+  color: var(--color-orange);
+}
+
+.detail-section {
+  margin-top: 24px;
+}
+
+.detail-section h2 {
+  margin: 0 0 14px;
+  color: var(--color-text);
+  font-size: 1.12rem;
+}
+
+.ingredient-list,
+.instruction-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ingredient-list li,
+.instruction-list li {
+  border: 1px solid var(--color-line);
+  border-radius: 18px;
+  background: var(--color-surface);
+  color: var(--color-muted);
+  line-height: 1.45;
+}
+
+.ingredient-list li {
+  padding: 13px 15px;
+}
+
+.instruction-list {
+  counter-reset: instruction;
+}
+
+.instruction-list li {
+  position: relative;
+  min-height: 58px;
+  padding: 13px 15px 13px 58px;
+  counter-increment: instruction;
+}
+
+.instruction-list li::before {
+  position: absolute;
+  top: 13px;
+  left: 14px;
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255, 90, 61, 0.16);
+  color: var(--color-orange);
+  content: counter(instruction, decimal-leading-zero);
+  font-size: 0.75rem;
+  font-weight: 900;
+}
+
 @media (min-width: 900px) {
   .app-shell,
   .landing-shell,
