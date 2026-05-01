@@ -1,3 +1,4 @@
+import { createElement } from "react";
 import { Bookmark, Home, Search, UserRound } from "lucide-react";
 import { NavLink } from "react-router-dom";
 
@@ -13,7 +14,7 @@ export function BottomNav() {
     <nav className="bottom-nav" aria-label="Primary navigation">
       {navItems.map(({ label, to, icon: Icon }) => (
         <NavLink key={label} to={to} className="bottom-nav__link" aria-label={label}>
-          <Icon size={22} strokeWidth={2} />
+          {createElement(Icon, { size: 22, strokeWidth: 2 })}
         </NavLink>
       ))}
     </nav>
