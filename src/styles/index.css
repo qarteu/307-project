@@ -555,6 +555,236 @@ img {
   font-weight: 700;
 }
 
+.dashboard-greeting {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.avatar-chip {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--color-line);
+  border-radius: 50%;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 900;
+}
+
+.dashboard-greeting span {
+  color: var(--color-text);
+  font-weight: 750;
+}
+
+.recipe-list-hero h1 {
+  margin: 0 0 22px;
+  color: var(--color-text);
+  font-size: clamp(2.35rem, 12vw, 3.1rem);
+  line-height: 1.08;
+}
+
+.search-filter {
+  display: grid;
+  gap: 16px;
+}
+
+.search-filter__input {
+  height: 56px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 13px;
+  border: 1px solid #555555;
+  border-radius: 28px;
+  padding: 0 17px;
+  background: var(--color-surface-strong);
+  color: var(--color-muted);
+}
+
+.search-filter__input input {
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  outline: none;
+}
+
+.category-row {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+
+.category-row::-webkit-scrollbar {
+  display: none;
+}
+
+.category-row button {
+  min-width: 72px;
+  min-height: 44px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-muted);
+  cursor: pointer;
+}
+
+.category-row button.is-active {
+  border-color: var(--color-orange);
+  background: var(--color-orange);
+  color: var(--color-text);
+  font-weight: 850;
+}
+
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 22px 0 26px;
+}
+
+.quick-actions a,
+.quick-actions button {
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  gap: 7px;
+  border: 0;
+  background: transparent;
+  color: var(--color-muted);
+  cursor: pointer;
+}
+
+.quick-actions svg {
+  width: 58px;
+  height: 58px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--color-text);
+}
+
+.quick-actions span {
+  font-size: 0.78rem;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 1.12rem;
+}
+
+.section-heading a {
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.recipe-stack {
+  display: grid;
+  gap: 16px;
+}
+
+.recipe-card {
+  position: relative;
+  min-height: 154px;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--color-surface);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.28);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 154px;
+  object-fit: cover;
+}
+
+.recipe-card__shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.72), transparent 88%);
+}
+
+.recipe-card__heart,
+.recipe-card__open {
+  position: absolute;
+  top: 16px;
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.recipe-card__heart {
+  left: 16px;
+}
+
+.recipe-card__heart.is-saved {
+  color: var(--color-orange);
+}
+
+.recipe-card__open {
+  right: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--color-bg-deep);
+}
+
+.recipe-card__content {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 18px;
+}
+
+.recipe-card__content h2 {
+  max-width: 210px;
+  margin: 0 0 10px;
+  color: var(--color-text);
+  font-size: 1.1rem;
+  line-height: 1.2;
+}
+
+.recipe-card__time {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 7px 10px;
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--color-muted);
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.recipe-card--compact {
+  min-height: 126px;
+}
+
+.recipe-card--compact img {
+  min-height: 126px;
+}
+
 @media (min-width: 900px) {
   .app-shell,
   .landing-shell,
