@@ -990,6 +990,169 @@ img {
   font-size: 0.86rem;
 }
 
+.profile-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 16px;
+  padding: 20px;
+}
+
+.profile-avatar,
+.ingredient-dot {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--color-text);
+  font-weight: 900;
+}
+
+.profile-avatar {
+  width: 68px;
+  height: 68px;
+  background: var(--color-orange);
+  font-size: 1.7rem;
+}
+
+.profile-card h2,
+.add-ingredient-card h2,
+.ingredient-row h3 {
+  margin: 0;
+  color: var(--color-text);
+}
+
+.profile-card p,
+.ingredient-row p {
+  margin: 5px 0 0;
+  color: var(--color-muted);
+}
+
+.profile-pills {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.profile-pills span,
+.ingredient-status {
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: var(--color-surface-strong);
+  color: var(--color-text);
+  padding: 7px 10px;
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+.add-ingredient-card {
+  margin-top: 18px;
+  padding: 18px;
+}
+
+.add-ingredient-row {
+  display: grid;
+  grid-template-columns: 1fr 54px 64px 42px;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.add-ingredient-row span {
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  background: var(--color-surface-strong);
+  color: var(--color-text);
+  padding: 0 12px;
+  font-size: 0.88rem;
+}
+
+.add-ingredient-row button {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-orange);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.profile-heading {
+  margin: 28px 0 14px;
+}
+
+.profile-heading button {
+  border: 0;
+  background: transparent;
+  color: var(--color-orange);
+  font-weight: 850;
+  cursor: pointer;
+}
+
+.ingredient-stack {
+  display: grid;
+  gap: 12px;
+}
+
+.ingredient-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto auto;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--color-line);
+  border-radius: 20px;
+  background: var(--color-surface);
+  padding: 12px;
+}
+
+.ingredient-dot {
+  width: 38px;
+  height: 38px;
+  background: var(--color-orange);
+  font-size: 0.86rem;
+}
+
+.ingredient-dot--green {
+  background: var(--color-green);
+  color: var(--color-bg-deep);
+}
+
+.ingredient-dot--yellow {
+  background: var(--color-yellow);
+  color: var(--color-bg-deep);
+}
+
+.ingredient-dot--blue {
+  background: var(--color-blue);
+  color: var(--color-bg-deep);
+}
+
+.ingredient-dot--purple {
+  background: #a98bff;
+}
+
+.ingredient-row h3 {
+  font-size: 0.95rem;
+}
+
+.ingredient-row p {
+  font-size: 0.78rem;
+}
+
+.ingredient-row button {
+  border: 0;
+  background: transparent;
+  color: var(--color-muted);
+  cursor: pointer;
+}
+
+.ingredient-row button:last-child {
+  color: var(--color-orange);
+}
+
 @media (min-width: 900px) {
   .app-shell,
   .landing-shell,
